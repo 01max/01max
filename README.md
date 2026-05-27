@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Maxime 👋
 
-<!--
-**01max/01max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Backend Engineer / Tech Lead in Bordeaux, France. I mostly speak Ruby, Rails, PostgreSQL, Sidekiq, Elasticsearch, and "why is this endpoint doing 5000 queries ?"
 
-Here are some ideas to get you started:
+At work, I build and untangle B2B SaaS backend systems : performance, reliability, observability, architecture, rollout plans, CR, mentoring, and of course breaking the prod from time to time 💅
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Things I like
+
+- Calm production ✨
+- Useful internal tooling 
+- Lovely DevX
+- Tiny side projects with suspiciously practical names
+
+<!-- TODO : Add : ## You can checkout my recent toys and yapping sessions here : [01max.io](https://01max.io) -->
