@@ -12,4 +12,4 @@ At work, I build and untangle B2B SaaS backend systems : performance, reliabilit
 - Lovely DevX
 - Tiny side projects with suspiciously practical names
 
-<!-- TODO : Add : ## You can checkout my recent toys and yapping sessions here : [01max.io](https://01max.io) -->
+## You can checkout my recent toys and yapping sessions here : [01max.io](https://01max.io)
